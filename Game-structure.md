@@ -1,6 +1,6 @@
 This page describes the phases of the game, the structure of the player turn and the steps of the attack resolution.
 
-##  The game
+##  THE GAME
 This is the basic game structure.
 [[https://github.com/alexMoraes/mlp2018/blob/master/report/images/Model__Game__Game_1.jpg]]
 
@@ -13,7 +13,7 @@ Each player starts the game with a random selection of tiles. The player then pl
 ### Hand out player missions
 In a Secrete Mission game, the player starts the game with a random mission drawn from the Secrete Mission deck.
 
-## The turn
+## THE TURN
 In each player turn the following actions are taken.
 [[https://github.com/alexMoraes/mlp2018/blob/master/report/images/Model__Turn__Turn_2.jpg]]
 
@@ -54,7 +54,7 @@ In a World Domination game the player who, at the end of his turn, controls ever
 
 In a Secrete Mission game the player who, at the end of his turn, meets the requirements of his mission card wins the game.
 
-## The attack phase
+## THE ATTACK PHASE
 When attacking, the players take the following actions. The player may perform any number of attacks in a turn as long as they own at least one territory with more than one army.
 
 [[https://github.com/alexMoraes/mlp2018/blob/master/report/images/Model__Attack__Attack_4.jpg]]
