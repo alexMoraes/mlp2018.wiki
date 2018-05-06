@@ -55,8 +55,25 @@ In a World Domination game the player who, at the end of his turn, controls ever
 In a Secrete Mission game the player who, at the end of his turn, meets the requirements of his mission card wins the game.
 
 ## The attack phase
-When attacking, the players take the following actions
+When attacking, the players take the following actions. The player may perform any number of attacks in a turn as long as they own at least one territory with more than one army.
+
 [[https://github.com/alexMoraes/mlp2018/blob/master/report/images/Model__Attack__Attack_4.jpg]]
+
+### Select source territory
+Any territory with more than one army is eligible as a source of an attack.
+
+### Select target
+The target of an attack may be any territory owned by an opponent that is adjacent to the source of the attack.
+
+### Dice roll
+The attacker rolls 1, 2 or three dice and there must be one army on the source territory for each dice chosen plus one occupation army. The defender rolls 1 or two dice and there must by one army on the defending territory for each dice chosen. The two players rolls their dice at the same time.
+
+If one player chose more dice than the other, they discard the smallest rolls until both players have the same number of dice rolls.
+
+The rolls are than compared to determine the outcome of the attack. The biggest attack roll is compared with the biggest defending roll. If the attack roll is bigger than the defending roll, the defender loses one army. If the defending roll is equal or bigger, the attacker loses one army. This process is repeated for the next biggest rolls of both sides until all rolls are compared.
+
+### Outcome
+If the defending territory is left with no armies, the attacking player moves all the armies used in the attack that were not lost to the now conquered territory.
 
 ## References
 * [Risk rules](https://www.hasbro.com/common/instruct/risk.pdf)
