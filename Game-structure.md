@@ -11,3 +11,6 @@ In each player turn the following actions are taken.
 ### The attack phase
 When attacking, the players take the following actions
 [[https://github.com/alexMoraes/mlp2018/blob/master/report/images/Model__Attack__Attack_4.jpg]]
+
+### References
+* [Risk rules](https://www.hasbro.com/common/instruct/risk.pdf)
