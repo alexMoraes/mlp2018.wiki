@@ -8,7 +8,7 @@ This is the basic game structure.
 The order of play is determined at random.
 
 ### Hand out initial tiles
-Each player starts the game with a random selection of tiles. The player then places one army on each of their tiles.
+Each player, in turns, chooses one uncontrolled territory and claim it by placing one army on it.
 
 ### Hand out player missions
 In a Secrete Mission game, the player starts the game with a random mission drawn from the Secrete Mission deck.
